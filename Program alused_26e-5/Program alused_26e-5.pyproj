@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>1640d190-49f0-4027-bc1d-47b957c4bfb9</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>too3_2.py</StartupFile>
+    <StartupFile>4_0.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,6 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="4_0.py" />
     <Compile Include="Program_alused_26e_5.py" />
     <Compile Include="too 3.0.py" />
     <Compile Include="too2_1.py" />

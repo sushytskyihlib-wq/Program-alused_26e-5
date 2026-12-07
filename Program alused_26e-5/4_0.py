@@ -52,3 +52,5 @@ print("Keskmine hinne:",keskmine)
 print("Parim hinne:",max(hinded))
 print("Halvin hinded:",min(hinded))
 print("Viiteid on:",hinded.count(5))
+
+

@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>1640d190-49f0-4027-bc1d-47b957c4bfb9</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>4_0.py</StartupFile>
+    <StartupFile>4_1too.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -22,6 +22,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="4_0.py" />
+    <Compile Include="4_1too.py" />
     <Compile Include="Program_alused_26e_5.py" />
     <Compile Include="too 3.0.py" />
     <Compile Include="too2_1.py" />

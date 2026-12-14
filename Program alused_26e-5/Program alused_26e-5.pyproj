@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>1640d190-49f0-4027-bc1d-47b957c4bfb9</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>4_1too.py</StartupFile>
+    <StartupFile>Too_5.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -23,6 +23,7 @@
   <ItemGroup>
     <Compile Include="4_0.py" />
     <Compile Include="4_1too.py" />
+    <Compile Include="Minu_oma_module.py" />
     <Compile Include="Program_alused_26e_5.py" />
     <Compile Include="too 3.0.py" />
     <Compile Include="too2_1.py" />
@@ -30,6 +31,7 @@
     <Compile Include="too3_2.py" />
     <Compile Include="too3_3.py" />
     <Compile Include="Too_1.1.py" />
+    <Compile Include="Too_5.py" />
     <Compile Include="töö1_3.py" />
     <Compile Include="töö2.py" />
     <Compile Include="Töö2_5.py" />
